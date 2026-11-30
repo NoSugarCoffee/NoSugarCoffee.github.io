@@ -6,6 +6,13 @@
     <description>每周新冒头的 AI 开源项目</description>
     <language>zh-CN</language>
     <item>
+      <title>AI 开源雷达 · 第 49 周：给 agent 发装备</title>
+      <link>https://NoSugarCoffee.github.io/radar/2026-W49</link>
+      <guid>https://NoSugarCoffee.github.io/radar/2026-W49</guid>
+      <pubDate>Mon, 30 Nov 2026 06:12:02 GMT</pubDate>
+      <description>本周新上榜的项目都在给 agent 发装备：n8n 的 nod 给它一台电脑，去真实网站追发票、退试用；magpie 把各家模型订阅池化，任意 agent 都能用。</description>
+    </item>
+    <item>
       <title>AI 开源雷达 · 第 48 周：Agent 编排扎堆</title>
       <link>https://NoSugarCoffee.github.io/radar/2026-W48</link>
       <guid>https://NoSugarCoffee.github.io/radar/2026-W48</guid>
