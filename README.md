@@ -8,7 +8,7 @@
 
   **☕ 诗序: the home of the 公众号「代码之序」, with notes on AI coding and code knowledge bases, plus a weekly radar of new AI open-source projects 📡**
 
-  [🏠 Home](https://NoSugarCoffee.github.io) · [✍️ 文章](https://NoSugarCoffee.github.io/articles) · [📡 AI 雷达](https://NoSugarCoffee.github.io/radar) · [🗄️ 归档](https://NoSugarCoffee.github.io/archive) · [🔖 订阅](https://NoSugarCoffee.github.io/feeds) · [🧩 Leetcode](https://nosugarcoffee.github.io/leetcode/)
+  [🏠 Home](https://NoSugarCoffee.github.io) · [✍️ 文章](https://NoSugarCoffee.github.io/articles) · [📘 从零写 Agent](https://nosugarcoffee.github.io/agent-from-zero/) · [📡 AI 雷达](https://NoSugarCoffee.github.io/radar) · [🗄️ 归档](https://NoSugarCoffee.github.io/archive) · [🔖 订阅](https://NoSugarCoffee.github.io/feeds) · [🧩 Leetcode](https://nosugarcoffee.github.io/leetcode/)
 </div>
 
 ---
