@@ -75,6 +75,7 @@ import legacyTrendingRoutes from './src/data/legacy-trending-routes.json';
         },
         items: [
           {to: '/articles', label: '文章', position: 'left'},
+          {href: 'https://nosugarcoffee.github.io/agent-from-zero/', label: '从零写 Agent', position: 'left'},
           {to: '/radar', label: 'AI 雷达', position: 'left'},
           {to: '/archive', label: '归档', position: 'left'},
           {to: '/feeds', label: '订阅', position: 'right'},
