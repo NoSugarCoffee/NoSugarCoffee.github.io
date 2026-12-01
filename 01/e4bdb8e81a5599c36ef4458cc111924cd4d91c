@@ -1,0 +1,21 @@
+README.md
+  s_ba08217f2a8f07::t_7e56b1d1c1bf0e 11
+docusaurus.config.js
+  s_ba08217f2a8f07::t_092d84b77014e6 78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "01e4bdb8e81a5599c36ef4458cc111924cd4d91c",
+  "prompts": {},
+  "sessions": {
+    "s_ba08217f2a8f07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f8e-cbdb-76c1-a454-dadf0d7f6521",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "NoSugarCoffee <25247325+NoSugarCoffee@users.noreply.github.com>"
+    }
+  }
+}
