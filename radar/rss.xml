@@ -6,6 +6,13 @@
     <description>每周新冒头的 AI 开源项目</description>
     <language>zh-CN</language>
     <item>
+      <title>AI 开源雷达 · 第 50 周：技能包扎堆上榜</title>
+      <link>https://NoSugarCoffee.github.io/radar/2026-W50</link>
+      <guid>https://NoSugarCoffee.github.io/radar/2026-W50</guid>
+      <pubDate>Mon, 07 Dec 2026 06:14:17 GMT</pubDate>
+      <description>本周新上榜的项目里，最显眼的一批是 agent 技能包：Google 官方发布 gemini-skills，icm-architect 一周涨四千多星，开放的 SKILL.md 格式正被各家 agent 采纳。</description>
+    </item>
+    <item>
       <title>AI 开源雷达 · 第 49 周：给 agent 发装备</title>
       <link>https://NoSugarCoffee.github.io/radar/2026-W49</link>
       <guid>https://NoSugarCoffee.github.io/radar/2026-W49</guid>
