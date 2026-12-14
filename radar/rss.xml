@@ -6,6 +6,13 @@
     <description>每周新冒头的 AI 开源项目</description>
     <language>zh-CN</language>
     <item>
+      <title>AI 开源雷达 · 第 51 周：Agent 配套工具扎堆</title>
+      <link>https://NoSugarCoffee.github.io/radar/2026-W51</link>
+      <guid>https://NoSugarCoffee.github.io/radar/2026-W51</guid>
+      <pubDate>Mon, 14 Dec 2026 12:27:28 GMT</pubDate>
+      <description>本周首登榜单的项目多在给编码 agent 做配套：Y Combinator CEO 写的 gstack 管审查与危险命令，hindsight 给 agent 配学习型记忆，token 降本和技能包也成批上榜。</description>
+    </item>
+    <item>
       <title>AI 开源雷达 · 第 50 周：技能包扎堆上榜</title>
       <link>https://NoSugarCoffee.github.io/radar/2026-W50</link>
       <guid>https://NoSugarCoffee.github.io/radar/2026-W50</guid>
