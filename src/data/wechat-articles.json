@@ -1,5 +1,12 @@
 [
   {
+    "url": "https://mp.weixin.qq.com/s/0zy8WHDegR81vsjWlwLLHA",
+    "title": "用人不疑，那 AI 呢？看 Orca CEO 怎么管 100 个 Agent",
+    "description": "深度用 Orca 后看梁津晶 2 小时直播：并发 400 降到 100、Bot 调度与 5 条交付原则。",
+    "cover": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/hqhicgibNHybTD1G8Lic8NpRpdZTOU23Am83bIjWAic86PZDAUezvVNDz8G3pkp5ojAOG0aKTGhHic9bqN99c2oUiapXJ0S2KVeR3Bl0eOBtfXyvc/0?wx_fmt=jpeg",
+    "publishedAt": "2026-12-21T13:33:02.000Z"
+  },
+  {
     "url": "https://mp.weixin.qq.com/s/YBsfvZupJySfTzENUP_Jvw",
     "title": "从 Ubuntu 到 macOS，我把开发环境交给了 Nix",
     "description": "",
